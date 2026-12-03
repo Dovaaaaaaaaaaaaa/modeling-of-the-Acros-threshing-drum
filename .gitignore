@@ -1,0 +1,6 @@
+slprj/
+*_rsim_rtw/
+*.slxc
+*.autosave
+*.asv
+*.mex*
